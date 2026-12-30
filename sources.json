@@ -1,0 +1,132 @@
+{
+  "7xTGNNLPyMI": {
+    "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+    "title": "Karpathy’s video on LLMs",
+    "topic": "Karpathy’s video on LLMs"
+  },
+  "course": {
+    "url": "https://www.coursera.org/learn/ai-capabilities-and-limitations",
+    "title": "AI Capabilities and Limitations",
+    "topic": "AI Capabilities and Limitations"
+  },
+  "5sLYAQS9sWQ": {
+    "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ",
+    "title": "How Large Language Models Work",
+    "topic": "How LLMs work"
+  },
+  "qYNweeDHiyU": {
+    "url": "https://www.youtube.com/watch?v=qYNweeDHiyU",
+    "title": "AI, Machine Learning, Deep Learning and Generative AI Explained",
+    "topic": "AI, machine learning and generative AI"
+  },
+  "ZXiruGOCn9s": {
+    "url": "https://www.youtube.com/watch?v=ZXiruGOCn9s",
+    "title": "What are Transformers?",
+    "topic": "Transformers"
+  },
+  "-QVoIxEpFkM": {
+    "url": "https://www.youtube.com/watch?v=-QVoIxEpFkM",
+    "title": "What is a Context Window? Unlocking LLM Secrets",
+    "topic": "Context windows"
+  },
+  "cfqtFvWOfg0": {
+    "url": "https://www.youtube.com/watch?v=cfqtFvWOfg0",
+    "title": "Why Large Language Models Hallucinate",
+    "topic": "Hallucinations"
+  },
+  "i1ZmNUbRGD4": {
+    "url": "https://www.youtube.com/watch?v=i1ZmNUbRGD4",
+    "title": "AI Agents vs Business Rules: Which Should Make Decisions?",
+    "topic": "Probabilistic versus deterministic outcomes"
+  },
+  "wgfSDrqYMJ4": {
+    "url": "https://www.youtube.com/watch?v=wgfSDrqYMJ4",
+    "title": "What are Word Embeddings?",
+    "topic": "Embeddings"
+  },
+  "t9IDoenf-lo": {
+    "url": "https://www.youtube.com/watch?v=t9IDoenf-lo",
+    "title": "What is a Vector Database?",
+    "topic": "Vector databases"
+  },
+  "T-D1OfcDW1M": {
+    "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+    "title": "What is Retrieval-Augmented Generation?",
+    "topic": "Retrieval-augmented generation (RAG)"
+  },
+  "vD0E3EUb8-8": {
+    "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8",
+    "title": "Context Engineering vs. Prompt Engineering",
+    "topic": "Prompt versus context engineering"
+  },
+  "h8gMhXYAv1k": {
+    "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k",
+    "title": "What is Tool Calling? Connecting LLMs to Your Data",
+    "topic": "Tool calling"
+  },
+  "7j1t3UZA1TY": {
+    "url": "https://www.youtube.com/watch?v=7j1t3UZA1TY",
+    "title": "MCP vs API: Simplifying AI Agent Integration with External Data",
+    "topic": "MCP and APIs"
+  },
+  "F8NKVhkZZWI": {
+    "url": "https://www.youtube.com/watch?v=F8NKVhkZZWI",
+    "title": "What are AI Agents?",
+    "topic": "AI agents"
+  },
+  "4Vg2aVtrX8k": {
+    "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k",
+    "title": "Building AI Agents for Real-World Problems & Workflows",
+    "topic": "Business workflows"
+  },
+  "Lg-meK5IU8Q": {
+    "url": "https://www.youtube.com/watch?v=Lg-meK5IU8Q",
+    "title": "What AI Agent Skills Are and How They Work",
+    "topic": "Agent skills"
+  },
+  "BacJ6sEhqMo": {
+    "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo",
+    "title": "The Four Types of Memory Every AI Agent Needs",
+    "topic": "Memory"
+  },
+  "enLbj0igyx4": {
+    "url": "https://www.youtube.com/watch?v=enLbj0igyx4",
+    "title": "What Are Large Reasoning Models?",
+    "topic": "Reasoning models"
+  },
+  "RRKwmeyIc24": {
+    "url": "https://www.youtube.com/watch?v=RRKwmeyIc24",
+    "title": "What Is an AI Stack?",
+    "topic": "Complete AI systems"
+  },
+  "jrHRe9lSqqA": {
+    "url": "https://www.youtube.com/watch?v=jrHRe9lSqqA",
+    "title": "What Is a Prompt Injection Attack?",
+    "topic": "Prompt injection"
+  },
+  "kDY4TodQwbg": {
+    "url": "https://www.youtube.com/watch?v=kDY4TodQwbg",
+    "title": "What are Large Language Model Benchmarks?",
+    "topic": "Benchmarks"
+  },
+  "trfUBIDeI1Y": {
+    "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y",
+    "title": "LLM as a Judge: Scaling AI Evaluation Strategies",
+    "topic": "Evaluating AI outputs"
+  },
+  "jFHPEQi55Ko": {
+    "url": "https://www.youtube.com/watch?v=jFHPEQi55Ko",
+    "title": "What is Explainable AI?",
+    "topic": "Explainability"
+  },
+  "HIusawrGBN4": {
+    "url": "https://www.youtube.com/watch?v=HIusawrGBN4",
+    "title": "What is Synthetic Data?",
+    "topic": "Synthetic data"
+  },
+  "C1ecR-sIE1A": {
+    "url": "https://www.youtube.com/watch?v=C1ecR-sIE1A",
+    "title": "Select the right AI use case for your business",
+    "topic": "Selecting business applications"
+  }
+}
